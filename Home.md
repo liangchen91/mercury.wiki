@@ -1,2 +1,9 @@
+Hi nipples,
+
 Welcome to the mercury wiki!
-奶子们，这是改变世界的计划的第一步！括弧滑稽笑
+
+This is our first step to conquer the world and make a sea of knowledge.
+
+括弧滑稽笑
+
+Nipple Chen
